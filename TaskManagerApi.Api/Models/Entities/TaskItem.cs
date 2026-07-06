@@ -1,3 +1,4 @@
+namespace TaskManagerApi.Api;
 public class TaskItem
 {
       public int Id { get; set; }
