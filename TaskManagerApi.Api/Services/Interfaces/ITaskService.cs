@@ -1,3 +1,4 @@
+using TaskManagerApi.Api.Models;
 namespace TaskManagerApi.Api.Services.Interfaces;
 
 public interface ITaskService

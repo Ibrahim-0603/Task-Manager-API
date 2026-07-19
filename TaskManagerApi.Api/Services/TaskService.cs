@@ -1,6 +1,7 @@
 using TaskManagerApi.Api.Repositories.Interfaces;
 using TaskManagerApi.Api.Services.Interfaces;
 using TaskManagerApi.Api.Exceptions;
+using TaskManagerApi.Api.Models;
 namespace TaskManagerApi.Api.Services;
 
 public class TaskService : ITaskService

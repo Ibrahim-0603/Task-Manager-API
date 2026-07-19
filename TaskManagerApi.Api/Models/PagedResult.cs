@@ -1,4 +1,4 @@
-namespace TaskManagerApi.Api;
+namespace TaskManagerApi.Api.Models;
 public class PagedResult<T>
 {
       public IEnumerable<T> Data { get; set; } = [];

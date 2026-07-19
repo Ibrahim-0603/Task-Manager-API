@@ -1,4 +1,5 @@
 using TaskManagerApi.Api.Repositories.Interfaces;
+using TaskManagerApi.Api.Models;
 namespace TaskManagerApi.Api.Repositories;
 
 public class TaskRepository : ITaskRepository{

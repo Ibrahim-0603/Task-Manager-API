@@ -1,4 +1,4 @@
-namespace TaskManagerApi.Api;
+namespace TaskManagerApi.Api.Models;
 public class PaginationParams
 {
       private const int MaxPageSize = 100;

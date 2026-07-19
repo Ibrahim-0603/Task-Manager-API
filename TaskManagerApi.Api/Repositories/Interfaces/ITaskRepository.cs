@@ -1,3 +1,4 @@
+using TaskManagerApi.Api.Models;
 namespace TaskManagerApi.Api.Repositories.Interfaces;
 
 public interface ITaskRepository
