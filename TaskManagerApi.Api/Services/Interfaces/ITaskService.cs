@@ -2,7 +2,7 @@ namespace TaskManagerApi.Api.Services.Interfaces;
 
 public interface ITaskService
 {
-      List<TaskItem> GetAllTasks();
+      PagedResult<TaskItem> GetAllTasks(TaskFilterParams filterParams);
       TaskItem? GetTaskById(int id);
       TaskItem CreateTask(string title);
 }

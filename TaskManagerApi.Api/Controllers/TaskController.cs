@@ -16,9 +16,10 @@ public class TaskController : ControllerBase
 
       // GET/api/tasks
       [HttpGet]
-      public IActionResult GetAll()
+      public IActionResult GetAll([FromQuery] TaskFilterParams filterParams)
       {
-            return Ok(_taskService.GetAllTasks());
+            var result = _taskService.GetAllTasks(filterParams);
+            return Ok(result);
       }
 
       // GET/api/tasks/{id}
