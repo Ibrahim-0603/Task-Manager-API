@@ -5,6 +5,8 @@ using TaskManagerApi.Api.Services;
 using TaskManagerApi.Api.Services.Interfaces;
 using TaskManagerApi.Api.Repositories.Interfaces;
 using TaskManagerApi.Api.Middleware;
+using TaskManagerApi.Api.Data;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddSwaggerGen(c =>
@@ -24,8 +26,8 @@ builder.Services.AddSwaggerGen(c =>
 builder.Services.AddControllers();
 builder.Services.AddScoped<ITaskRepository, TaskRepository>();
 builder.Services.AddScoped<ITaskService, TaskService>();
-
 builder.Services.AddOpenApi();
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("Default")));
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
